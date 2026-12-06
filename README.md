@@ -147,12 +147,12 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=AbanoubEmadM&show_icons=true&theme=tokyonight&hide_border=true"
     alt="GitHub Stats"
     height="170"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbanoubEmadM&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbanoubEmadM&layout=compact&theme=tokyonight&hide_border=true"
     alt="Top Languages"
     height="170"
   />
