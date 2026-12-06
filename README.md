@@ -142,17 +142,28 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 
 ---
 
+
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbanoubEmadM&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+    height="170"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbanoubEmadM&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="170"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=AbanoubEmadM&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
-
 ---
 
 ## Connect With Me
@@ -161,7 +172,7 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
   <a href="https://github.com/AbanoubEmadM">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/abanoub-emad-11b39717b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:AbanoubEmadMakrem@outlook.com">
@@ -170,7 +181,7 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 </p>
 
 <p align="center">
-  <a href="https://abanoub-emad.netlify.app">Portfolio Website</a>
+  <a href="https://abanoub-emad.vercel.app/">Portfolio Website</a>
 </p>
 
 ---
