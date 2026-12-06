@@ -1,69 +1,81 @@
 # Abanoub Emad Makrem
 
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="IT Infrastructure | System Administration | Network Engineering"/>
+</p>
 
+<p align="center">
+  <a href="https://github.com/AbanoubEmadM">
+    <img src="https://img.shields.io/badge/GitHub-AbanoubEmadM-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/IT_Infrastructure-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/System_Administration-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Networking-0EA5E9?style=for-the-badge"/>
+</p>
 
-### IT Infrastructure | System Administration | Network Engineering
+### About Me
 
-IT student at the Faculty of Computers and Artificial Intelligence, Cairo University, with a strong interest in IT infrastructure, system administration, and enterprise networking.
+IT student at the Faculty of Computers and Artificial Intelligence, Cairo University, interested in IT infrastructure, system administration, and enterprise networking.
 
 I focus on building practical labs that simulate real-world IT environments, developing my technical skills through implementation, troubleshooting, and documentation.
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-**Operating Systems & System Administration**
-- Red Hat Enterprise Linux (RHEL 9)
-- Linux User & Group Management
-- File Permissions, ACLs & Sudo
-- Windows Server Administration
-- Active Directory & Group Policy
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,redhat,windows,bash,git,github,azure,vscode&theme=dark" alt="Technical skills"/>
+</p>
 
-**Networking**
-- CCNA (In Progress)
-- VLANs & Inter-VLAN Routing
-- VLSM & Subnetting
-- EtherChannel & STP
-- Dynamic Routing (OSPF, EIGRP)
-- Cisco Packet Tracer
-
-**Tools & Virtualization**
-- VirtualBox
-- VMware
-- Git & GitHub
-- Windows Server Management Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CCNA-In_Progress-2563EB?style=flat-square"/>
+</p>
 
 ---
 
 ## Featured Projects
 
-### 1. Enterprise Active Directory & Group Policy Management Lab
+### 01. Windows Server – Active Directory & Group Policy Lab
+
+<p>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/GPO-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RBAC-0891B2?style=flat-square"/>
+</p>
 
 A hands-on Windows Server infrastructure lab simulating a multi-department enterprise environment.
 
-**Key Implementations:**
-
+**Key Implementations**
 - Active Directory Domain Services (AD DS).
 - Organizational Units and Security Groups.
 - Role-Based Access Control (RBAC).
-- Group Policy Objects (GPO).
-- Security Filtering and GPO Inheritance.
+- Group Policy Objects and Security Filtering.
 - Endpoint Hardening and USB Storage Restrictions.
 - Centralized Workstation Management.
 - Group Policy Verification and Troubleshooting.
 
-**Technologies:** Windows Server, Active Directory, DNS, GPO, GPMC, PowerShell.
-
-[View Repository →](https://github.com/AbanoubEmadM/Windows-Server-AD-GPO-Lab)
+[View Project Repository →](https://github.com/AbanoubEmadM/Windows-Server-AD-GPO-Lab)
 
 ---
 
-### 2. NexaTech Solutions – Medium Enterprise Network Design
+### 02. NexaTech Solutions – Medium Enterprise Network Design
+
+<p>
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VLANs-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/EtherChannel-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Rapid_PVST%2B-0EA5E9?style=flat-square"/>
+</p>
 
 Designed and implemented a scalable two-tier enterprise network architecture for a fictional company with 170 employees and projected growth to 250 employees.
 
-**Key Implementations:**
-
+**Key Implementations**
 - Two-tier hierarchical architecture (Access & Distribution).
 - Six Layer 2 access switches and two distribution switches.
 - Seven departmental VLANs.
@@ -77,36 +89,45 @@ Designed and implemented a scalable two-tier enterprise network architecture for
 
 **Verification:** VLAN connectivity, EtherChannel operation, STP behavior, redundant uplink failover, and inter-VLAN communication.
 
-**Technologies:** Cisco Packet Tracer, Cisco IOS, VLANs, VLSM, EtherChannel, Rapid PVST+, Inter-VLAN Routing.
-
-[View Repository →](https://github.com/AbanoubEmadM/Enterprise-Network-Design-Labs)
+[View Project Repository →](https://github.com/AbanoubEmadM/Enterprise-Network-Design-Labs)
 
 ---
 
-### 3. Small Business IT Infrastructure Lab
+### 03. Small Business IT Infrastructure Lab
+
+<p>
+  <img src="https://img.shields.io/badge/RHEL_9-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux- FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/System_Administration-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ACLs-0891B2?style=flat-square"/>
+</p>
 
 A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure administration for a small business.
 
-**Key Implementations:**
-
+**Key Implementations**
 - Linux User and Group Management.
 - File Permissions and Access Control Lists (ACLs).
 - Sudo Privilege Management.
 - System Services Management.
 - Storage and Network Administration.
 
-**Technologies:** Red Hat Enterprise Linux 9, Linux CLI, systemd, ACLs, NetworkManager.
-
-[View Repository →](https://github.com/AbanoubEmadM/small-business-it-infrastructure-lab)
+[View Project Repository →](https://github.com/AbanoubEmadM/small-business-it-infrastructure-lab)
 
 ---
 
 ## Currently Learning
 
-- **CCNA:** Enterprise Networking and Cisco Technologies.
-- **Windows Server:** Active Directory and Infrastructure Administration.
-- **Linux:** Red Hat Enterprise Linux and System Administration.
-- **Cloud Infrastructure:** AWS and Azure Fundamentals.
+<p>
+  <img src="https://img.shields.io/badge/CCNA-In_Progress-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Windows_Server-Studying-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RHEL-Linux_Administration-EE0000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS_%26_Azure_Fundamentals-0EA5E9?style=flat-square"/>
+</p>
+
+- Cisco networking and enterprise infrastructure.
+- Windows Server Administration.
+- Red Hat Enterprise Linux.
+- Cloud Infrastructure and DevOps Fundamentals.
 
 ---
 
@@ -123,20 +144,41 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&hide_title=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=AbanoubEmadM\&show_icons=true\&hide_title=true\&theme=transparent\&hide_border=true)" height="150" alt="GitHub statistics" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbanoubEmadM&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages"/>
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity" /> \</p>
-
----
-
-## How to Reach Me
-
-- **GitHub:** [@AbanoubEmadM](https://github.com/AbanoubEmadM)
-- **Portfolio:** [abanoub-emad.netlify.app](https://abanoub-emad.vercel.app/)
-- **Email:** [AbanoubEmadMakrem@outlook.com](mailto\:AbanoubEmadMakrem@outlook.com)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+</p>
 
 ---
 
-\<p align="center">   \<i>"The best way to learn infrastructure is to build it, break it, troubleshoot it, and document it."\</i> \</p>
+## Connect With Me
 
-\<p align="center">   Thanks for visiting my profile! \</p>
+<p align="center">
+  <a href="https://github.com/AbanoubEmadM">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:AbanoubEmadMakrem@outlook.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://abanoub-emad.netlify.app">Portfolio Website</a>
+</p>
+
+---
+
+<p align="center">
+  <i>"The best way to learn infrastructure is to build it, break it, troubleshoot it, and document it."</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Thanks_for_visiting-2563EB?style=for-the-badge"/>
+</p>
