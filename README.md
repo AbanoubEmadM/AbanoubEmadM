@@ -1,16 +1,16 @@
-# Hi, I'm Abanoub Emad Makrem 👋
+# Abanoub Emad Makrem
+
+
 
 ### IT Infrastructure | System Administration | Network Engineering
 
-I'm an IT student at the Faculty of Computers and Artificial Intelligence, Cairo University, interested in building, managing, and troubleshooting IT infrastructure.
+IT student at the Faculty of Computers and Artificial Intelligence, Cairo University, with a strong interest in IT infrastructure, system administration, and enterprise networking.
 
-I enjoy turning theoretical knowledge into practical experience through hands-on labs that simulate real-world enterprise environments.
-
-My main areas of interest are Linux administration, Windows Server, enterprise networking, and cloud infrastructure.
+I focus on building practical labs that simulate real-world IT environments, developing my technical skills through implementation, troubleshooting, and documentation.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Operating Systems & System Administration**
 - Red Hat Enterprise Linux (RHEL 9)
@@ -35,67 +35,108 @@ My main areas of interest are Linux administration, Windows Server, enterprise n
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 1. Enterprise Active Directory & Group Policy Lab
-A hands-on Windows Server lab simulating a multi-department enterprise environment.
+### 1. Enterprise Active Directory & Group Policy Management Lab
 
-- Active Directory Domain Services (AD DS)
-- Organizational Units & Security Groups
-- Role-Based Access Control (RBAC)
-- Group Policy Objects (GPO)
-- Security Filtering & Endpoint Hardening
-- Group Policy Troubleshooting
+A hands-on Windows Server infrastructure lab simulating a multi-department enterprise environment.
+
+**Key Implementations:**
+
+- Active Directory Domain Services (AD DS).
+- Organizational Units and Security Groups.
+- Role-Based Access Control (RBAC).
+- Group Policy Objects (GPO).
+- Security Filtering and GPO Inheritance.
+- Endpoint Hardening and USB Storage Restrictions.
+- Centralized Workstation Management.
+- Group Policy Verification and Troubleshooting.
+
+**Technologies:** Windows Server, Active Directory, DNS, GPO, GPMC, PowerShell.
 
 [View Repository →](https://github.com/AbanoubEmadM/Windows-Server-AD-GPO-Lab)
 
+---
+
 ### 2. NexaTech Solutions – Medium Enterprise Network Design
 
-Designed and implemented a scalable two-tier enterprise network architecture for a fictional company with 170 employees and planned growth to 250 employees, using Cisco Packet Tracer.
+Designed and implemented a scalable two-tier enterprise network architecture for a fictional company with 170 employees and projected growth to 250 employees.
 
 **Key Implementations:**
-- Two-tier hierarchical network architecture (Access & Distribution).
-- VLAN segmentation across seven departmental networks.
-- VLSM and IPv4 subnet planning.
-- Layer 2 trunking using IEEE 802.1Q.
+
+- Two-tier hierarchical architecture (Access & Distribution).
+- Six Layer 2 access switches and two distribution switches.
+- Seven departmental VLANs.
+- VLSM and IPv4 subnetting.
+- IEEE 802.1Q trunking.
 - EtherChannel between distribution switches.
 - Rapid PVST+ and Root Bridge configuration.
-- Redundant uplinks between access and distribution switches.
-- PortFast and BPDU Guard for access-layer protection.
-- Layer 3 switching and Inter-VLAN Routing using SVIs.
+- Redundant access-layer uplinks.
+- PortFast and BPDU Guard.
+- Layer 3 Switching and Inter-VLAN Routing using SVIs.
 
-**Technologies:** Cisco Packet Tracer, Cisco IOS, VLANs, VLSM, EtherChannel, Rapid PVST+, STP, Inter-VLAN Routing.
+**Verification:** VLAN connectivity, EtherChannel operation, STP behavior, redundant uplink failover, and inter-VLAN communication.
 
-**Verification:** Tested VLAN connectivity, EtherChannel operation, STP behavior, redundant uplinks, and inter-VLAN communication.
+**Technologies:** Cisco Packet Tracer, Cisco IOS, VLANs, VLSM, EtherChannel, Rapid PVST+, Inter-VLAN Routing.
 
 [View Repository →](https://github.com/AbanoubEmadM/Enterprise-Network-Design-Labs)
 
-### 3. Small Business IT Infrastructure Lab
-A practical infrastructure project using Red Hat Enterprise Linux 9 to simulate a small-business IT environment.
+---
 
-- Linux System Administration
-- User & Group Management
-- Permissions & Access Control
-- Infrastructure Services
-- Network Infrastructure
+### 3. Small Business IT Infrastructure Lab
+
+A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure administration for a small business.
+
+**Key Implementations:**
+
+- Linux User and Group Management.
+- File Permissions and Access Control Lists (ACLs).
+- Sudo Privilege Management.
+- System Services Management.
+- Storage and Network Administration.
+
+**Technologies:** Red Hat Enterprise Linux 9, Linux CLI, systemd, ACLs, NetworkManager.
 
 [View Repository →](https://github.com/AbanoubEmadM/small-business-it-infrastructure-lab)
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
-- CCNA – Cisco Networking
-- Windows Server Administration
-- Red Hat Enterprise Linux
-- Cloud Infrastructure & DevOps Fundamentals
-
----
-
-## 🎯 Career Interests
-
-IT Infrastructure · System Administration · Network Engineering · Cloud Computing
+- **CCNA:** Enterprise Networking and Cisco Technologies.
+- **Windows Server:** Active Directory and Infrastructure Administration.
+- **Linux:** Red Hat Enterprise Linux and System Administration.
+- **Cloud Infrastructure:** AWS and Azure Fundamentals.
 
 ---
 
-**I believe the best way to learn infrastructure is to build it, break it, troubleshoot it, and document it.**
+## Ask Me About
+
+- Linux System Administration.
+- Windows Server and Active Directory.
+- Group Policy Management.
+- Network Design and Subnetting.
+- VLANs and Inter-VLAN Routing.
+- EtherChannel and Spanning Tree Protocol.
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=AbanoubEmadM&show_icons=true&hide_title=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=AbanoubEmadM\&show_icons=true\&hide_title=true\&theme=transparent\&hide_border=true)" height="150" alt="GitHub statistics" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=AbanoubEmadM\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity" /> \</p>
+
+---
+
+## How to Reach Me
+
+- **GitHub:** [@AbanoubEmadM](https://github.com/AbanoubEmadM)
+- **Portfolio:** [abanoub-emad.netlify.app](https://abanoub-emad.vercel.app/)
+- **Email:** [AbanoubEmadMakrem@outlook.com](mailto\:AbanoubEmadMakrem@outlook.com)
+
+---
+
+\<p align="center">   \<i>"The best way to learn infrastructure is to build it, break it, troubleshoot it, and document it."\</i> \</p>
+
+\<p align="center">   Thanks for visiting my profile! \</p>
