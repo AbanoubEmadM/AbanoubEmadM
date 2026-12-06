@@ -165,8 +165,6 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
   />
 </p>
 
----
-
 ## Connect With Me
 
 <p align="center">
