@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/AbanoubEmadM">
-    <img src="https://img.shields.io/badge/GitHub-AbanoubEmadM-181717?style=for-the-badge&logo=github" />
+    <img src="assets/profile-banner.png" width="100%" alt="IT Infrastructure Banner"/>
   </a>
   <img src="https://img.shields.io/badge/IT_Infrastructure-2563EB?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/System_Administration-0891B2?style=for-the-badge"/>
