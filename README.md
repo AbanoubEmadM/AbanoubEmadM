@@ -25,6 +25,7 @@ I focus on building practical labs that simulate real-world IT environments, dev
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/RHEL_9-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white"/>
   <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white"/>
   <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
@@ -37,7 +38,33 @@ I focus on building practical labs that simulate real-world IT environments, dev
 
 ## Featured Projects
 
-### 01. Windows Server – Active Directory & Group Policy Lab
+### 01. RHEL 9 – Server Hardening & Web Operations Lab
+
+<p>
+  <img src="https://img.shields.io/badge/RHEL_9-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenSSH-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SELinux_%26_firewalld-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Apache_httpd-0EA5E9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RBAC-2563EB?style=flat-square"/>
+</p>
+
+A production-aligned Red Hat Enterprise Linux 9 server build (`rhel-server01`) focused on host hardening, network isolation, verified backups, and least-privilege service delegation.
+
+**Key Implementations**
+- Network isolation on a dedicated internal subnet (`10.10.10.0/24`) with persistent `firewalld` zone policies.
+- Identity and Role-Based Access Control (RBAC) separating DevOps and Developer privileges.
+- Modular OpenSSH hardening (`/etc/ssh/sshd_config.d/`) enforcing key-only authentication and disabling root and password login.
+- Automated backup and integrity verification pipeline using `tar`, `sha256sum`, and `rsync --delete`.
+- Apache (`httpd`) web service deployment with verified SELinux (`httpd_sys_content_t`) contexts.
+- Scoped `sudo` delegation (`/etc/sudoers.d/`) validated via `visudo -cf` for granular service control.
+
+**Verification:** `HTTP 200 OK` reachability over `10.10.10.10`, active `sshd -T` policy enforcement, checksum validation, and positive/negative `sudo` boundary testing logged in `/var/log/secure`.
+
+[View Project Repository →](https://github.com/AbanoubEmadM/YOUR-RHEL9-REPO-NAME)
+
+---
+
+### 02. Windows Server – Active Directory & Group Policy Lab
 
 <p>
   <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white"/>
@@ -61,7 +88,7 @@ A hands-on Windows Server infrastructure lab simulating a multi-department enter
 
 ---
 
-### 02. NexaTech Solutions – Medium Enterprise Network Design
+### 03. NexaTech Solutions – Medium Enterprise Network Design
 
 <p>
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white"/>
@@ -90,28 +117,6 @@ Designed and implemented a scalable two-tier enterprise network architecture for
 
 ---
 
-### 03. Small Business IT Infrastructure Lab
-
-<p>
-  <img src="https://img.shields.io/badge/RHEL_9-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux- FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/System_Administration-2563EB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ACLs-0891B2?style=flat-square"/>
-</p>
-
-A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure administration for a small business.
-
-**Key Implementations**
-- Linux User and Group Management.
-- File Permissions and Access Control Lists (ACLs).
-- Sudo Privilege Management.
-- System Services Management.
-- Storage and Network Administration.
-
-[View Project Repository →](https://github.com/AbanoubEmadM/small-business-it-infrastructure-lab)
-
----
-
 ## Currently Learning
 
 <p>
@@ -130,7 +135,7 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 
 ## Ask Me About
 
-- Linux System Administration.
+- Linux System Administration & Server Hardening.
 - Windows Server and Active Directory.
 - Group Policy Management.
 - Network Design and Subnetting.
@@ -138,7 +143,6 @@ A practical Red Hat Enterprise Linux 9 project simulating IT infrastructure admi
 - EtherChannel and Spanning Tree Protocol.
 
 ---
-
 
 ## GitHub Statistics
 
