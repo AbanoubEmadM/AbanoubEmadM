@@ -60,7 +60,7 @@ A production-aligned Red Hat Enterprise Linux 9 server build (`rhel-server01`) f
 
 **Verification:** `HTTP 200 OK` reachability over `10.10.10.10`, active `sshd -T` policy enforcement, checksum validation, and positive/negative `sudo` boundary testing logged in `/var/log/secure`.
 
-[View Project Repository →](https://github.com/AbanoubEmadM/YOUR-RHEL9-REPO-NAME)
+[View Project Repository →](https://github.com/AbanoubEmadM/rhel9-enterprise-server-capstone)
 
 ---
 
